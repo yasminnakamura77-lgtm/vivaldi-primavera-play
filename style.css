@@ -1,0 +1,171 @@
+body { 
+    background-color: #0C0B12;
+    color: #f0f5fa;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center; 
+    padding: 100px 0;
+    margin: 100px 0;
+    overflow: hidden;
+}
+
+
+h1 {
+    font-weight: 350;
+    letter-spacing: 5px;
+}
+
+.linha-simples{
+    width: 100vw;
+    height: 470px;
+    display: block;
+    margin: 0px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.linha.simples path{
+    transition: d 0.15s ease;
+    
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    /*Deixar as pontas e curvas redondas/suaves*/
+
+    animation: pulse 2s ease-in-out infinite;
+    overflow-x: hidden;
+
+}
+
+.botao-primavera {
+    background: linear-gradient(135deg, #ff6b6b, #ff8e53);
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 14px 40px;
+    border: none;
+    border-radius: 50px;
+    box-shadow: 0 0 20px rgba(255, 107, 107, 0.4);
+    cursor: pointer;
+    /* quanto maior, mais devagar; animação começa e termina devagar */
+    transition: 0.3s ease;
+}
+
+/* quando o usuário passar o mouse por cima */
+.botao-primavera:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(255, 142, 83, 0.7);
+}
+
+#progresso{
+    width: 87%;
+    height: 1;
+    margin-top: 100px;
+}
+
+/* slider */
+
+input[type="range"] {
+    appearance: none;
+    background: #313131; /* cor do trilho */
+    border-radius: 100vw;
+    height: 10px;
+}
+
+/* bolinha */
+input[type="range"]::-webkit-slider-thumb {
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    background: #ff8e53; /* cor da bolinha */
+    box-shadow: 0 0 20px rgba(255, 142, 83, 1);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.slider {
+    width: 300px;
+    border-radius: 5px;
+    background: linear-gradient(to right,
+        #ff8e53 0%,      /* parte preenchida */
+        #ff8e53 0%,
+        #313131 0%,        /* parte restante */
+        #313131 100%);
+    position: fixed;
+    bottom: 50px;
+    left: 20px;
+}
+
+.rapidez {
+    margin-left: auto;
+    margin-right: auto;
+    appearance: none;
+    position: fixed;
+    bottom: 50px;
+    right: 20px;
+}
+
+#popup{
+    width: 50%;
+    padding: 35px;
+    border: none;
+    border-radius: 20px;
+    background: rgba(20,20,20,0.7);
+    color: white;
+    backdrop-filter: blur(10px);
+    animation: aparecer 0.4s ease;
+}
+
+#popup h1{
+    color: rgba(255, 255, 255, 0.8);
+}
+
+#popup button{
+    padding: 12px 28px;
+    border: none;
+    border-radius: 12px;
+    background: #FF8942;
+    color: white;
+    cursor: pointer;
+}
+
+@keyframes aparecer{
+  from{
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to{
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes sumir{
+  from{
+    opacity: 1;
+    transform: scale(1);
+  }
+  to{
+    opacity: 0;
+    transform: scale(0.8);
+  }
+}
+
+#info{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 1px solid #f0f5fa;
+    background: transparent;
+    color: #f0f5fa;
+    cursor: pointer;
+}
+
+#aceleracao{
+    font: 'Inter', sans-serif;
+    letter-spacing: 2px;
+    position: fixed;
+    bottom: 60px;
+    right: 27.5px;
+    font-weight: 400;
+    color: #ffffff;
+}

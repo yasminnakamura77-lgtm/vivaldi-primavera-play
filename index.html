@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play</title>
+</head>
+    <meta charset="UTF-8">
+    <title>Vivaldi - Primavera</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon_vivaldi.png" type="image/x-icon">
+</head>
+<body>
+    <button id="info" onclick="document.getElementById('popup').showModal()" 
+            style="position: fixed; top: 10px; left: 10px; padding: 5px 10px;">
+        i
+    </button>
+
+    <dialog id="popup">
+        <h1>Vivaldi e a Escolha de Primavera</h1>
+        <p>Antonio Vivaldi (1678-1741), compositor barroco conhecido como "il Prete Rosso", foi um mestre da forma concerto que influenciou toda a música clássica. "Primavera", o primeiro de seus Quatro Concertos, é talvez a obra clássica mais reconhecida mundialmente. Escolhemos essa música porque seu comportamento dinâmico espelha perfeitamente as parábolas: passagens que ascendem e descendem continuamente, com momentos de crescimento alternando com repouso, criando um diálogo constante entre aceleração positiva e negativa, exatamente como o movimento retilíneo uniformemente variado, MRUV.</p>
+        <h1>Como Funciona a Fórmula (Sorvetão)</h1>
+        <p>A parábola que você vê está sendo "desenhada" pela música em tempo real. Enquanto Primavera toca, o visualizador capta a intensidade do som, da forma que, quanto mais forte, mais a curva sobe. É como se a música estivesse "puxando" a parábola para cima e deixando ela voltar suavemente. A fórmula S = S₀ + v₀·t + (a·t²)/2 funciona assim: a altura inicial é sempre a mesma (S₀), a música começa com um impulso para cima (v₀), e depois a aceleração (a) traz tudo de volta. Se você aumentar a velocidade de reprodução, a parábola reage mais rápido — ela balança junto com a música, como se estivesse dançando. É assim que você literalmente vê a física da música acontecendo na tela.</p>
+        <button onclick="fecharPopup()">Fechar</button>
+    </dialog>
+    <h1>Vivaldi - Primavera</h1>
+    <button id="botao" class="botao-primavera">Tocar</button>
+    <audio id="primavera" src="primavera.ogg"></audio>
+        <svg class="linha-simples" viewBox = "0 0 1000 300">
+            <path d="M 0 60 L 1000 60"
+             id="curva" 
+             stroke = "#FF8942" 
+             stroke-width = 3.5
+             fill = "none"></path>
+        </svg>
+    <input type="range" 
+      id = "progresso"
+      min ="0"
+      max = "0"
+      value="0"
+      class="slider">
+    <p id="aceleracao">ACELERAÇÃO</p>
+    <input type="range" id="velocidade" min="0.5" max="1.5" step="0.1" value="1.0" class="rapidez">
+    <script src="script.js"></script>
+</body>
+</html>
